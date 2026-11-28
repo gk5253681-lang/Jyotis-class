@@ -1,8 +1,8 @@
 {
   "version": 1,
   "kind": "ai_generated_original_practice_not_pyq",
-  "updatedAt": "2026-11-28T07:49:15.092537+00:00",
-  "count": 26,
+  "updatedAt": "2026-11-28T13:36:04.852859+00:00",
+  "count": 34,
   "questions": [
     {
       "id": "ai-83c631a76db2e3b33aae",
@@ -367,6 +367,118 @@
       "correctIndex": 1,
       "explanation": "ଓଡ଼ିଆ ଭାଷାର ପ୍ରଥମ ମହାକାବ୍ୟ ସାରଳା ଦାସ ରଚନା କରିଛନ୍ତି",
       "topicTag": "ଓଡ଼ିଆ ସାହିତ୍ୟ"
+    },
+    {
+      "id": "ai-935111241fde89bc7aae",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ସାରଳା ଦାସଙ୍କ ମହାଭାରତ କେଉଁ ଶୈଳୀରେ ଲିଖିତ?",
+      "options": [
+        "ପୌରାଣିକ ଶୈଳୀ",
+        "କାବ୍ୟ ଶୈଳୀ",
+        "ଲୋକ ଶୈଳୀ",
+        "ପଞ୍ଚସଖା ଶୈଳୀ"
+      ],
+      "correctIndex": 2,
+      "explanation": "ସାରଳା ଦାସଙ୍କ ମହାଭାରତ ଲୋକ ଶୈଳୀରେ ଲିଖିତ।",
+      "topicTag": "Sarala Das, Ancient Odia Literature"
+    },
+    {
+      "id": "ai-ff0fdfe8540abafa3825",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କାଳର କେଉଁ କବି ଶ୍ରୀ ଜଗନ୍ନାଥଙ୍କ ଭକ୍ତ ଥିଲେ?",
+      "options": [
+        "ଜୟଦେବ",
+        "ଚିତ୍ତ ଦାସ",
+        "ମାର୍କଣ୍ଡେୟ ଦାସ",
+        "ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ"
+      ],
+      "correctIndex": 3,
+      "explanation": "ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ ପଞ୍ଚସଖା କାଳର କବି ଥିଲେ ଯିଏ ଶ୍ରୀ ଜଗନ୍ନାଥଙ୍କ ଭକ୍ତ ଥିଲେ।",
+      "topicTag": "Panchasakha, Medieval Odia Literature"
+    },
+    {
+      "id": "ai-90edcb1b33b640765375",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ଓଡ଼ିଆ ଭାଷାର ପ୍ରଥମ ଅତି ପ୍ରାଚୀନ କାବ୍ୟ କେଉଁଟି?",
+      "options": [
+        "ଚଣ୍ଡୀ ପୁରାଣ",
+        "ମହାଭାରତ",
+        "ରାମାୟଣ",
+        "ଭାଗବତ"
+      ],
+      "correctIndex": 0,
+      "explanation": "ଓଡ଼ିଆ ଭାଷାର ପ୍ରଥମ ଅତି ପ୍ରାଚୀନ କାବ୍ୟ ହେଉଛି ଚଣ୍ଡୀ ପୁରାଣ।",
+      "topicTag": "Ancient Odia Literature"
+    },
+    {
+      "id": "ai-7f26978144f27c6037ac",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କାଳର କେଉଁ କବି ଗୀତ ଗୋବିନ୍ଦ ରଚନା କରିଥିଲେ?",
+      "options": [
+        "ଜୟଦେବ",
+        "ଚିତ୍ତ ଦାସ",
+        "ମାର୍କଣ୍ଡେୟ ଦାସ",
+        "ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ"
+      ],
+      "correctIndex": 0,
+      "explanation": "ଜୟଦେବ ପଞ୍ଚସଖା କାଳର କବି ଥିଲେ ଯିଏ ଗୀତ ଗୋବିନ୍ଦ ରଚନା କରିଥିଲେ।",
+      "topicTag": "Panchasakha, Medieval Odia Literature"
+    },
+    {
+      "id": "ai-29430f489b72c118bbcf",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ଓଡ଼ିଆ ଭାଷାର ମଧ୍ୟ ଯୁଗ କାଳ କେଉଁ କାଳ ଥିଲା?",
+      "options": [
+        "୧୦ମ ଶତାବ୍ଦୀ - ୧୨ ଶତାବ୍ଦୀ",
+        "୧୨ ଶତାବ୍ଦୀ - ୧୫ ଶତାବ୍ଦୀ",
+        "୧୫ ଶତାବ୍ଦୀ - ୧୭ ଶତାବ୍ଦୀ",
+        "୧୭ ଶତାବ୍ଦୀ - ୧୯ ଶତାବ୍ଦୀ"
+      ],
+      "correctIndex": 1,
+      "explanation": "ଓଡ଼ିଆ ଭାଷାର ମଧ୍ୟ ଯୁଗ କାଳ ହେଉଛି ୧୨ ଶତାବ୍ଦୀ - ୧୫ ଶତାବ୍ଦୀ।",
+      "topicTag": "Medieval Odia Literature"
+    },
+    {
+      "id": "ai-fd15dd0dc7a8ee9f8159",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କାଳର କେଉଁ କବି ଶ୍ରୀ ଚୈତନ୍ୟ ମହାପ୍ରଭୁଙ୍କ ଅନୁଗାମୀ ଥିଲେ?",
+      "options": [
+        "ଜୟଦେବ",
+        "ଚିତ୍ତ ଦାସ",
+        "ମାର୍କଣ୍ଡେୟ ଦାସ",
+        "ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ"
+      ],
+      "correctIndex": 3,
+      "explanation": "ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ ପଞ୍ଚସଖା କାଳର କବି ଥିଲେ ଯିଏ ଶ୍ରୀ ଚୈତନ୍ୟ ମହାପ୍ରଭୁଙ୍କ ଅନୁଗାମୀ ଥିଲେ।",
+      "topicTag": "Panchasakha, Medieval Odia Literature"
+    },
+    {
+      "id": "ai-a66be92dc945966e8084",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ଓଡ଼ିଆ ଭାଷାର ପ୍ରଥମ ରାମାୟଣ କେଉଁ କବି ରଚନା କରିଥିଲେ?",
+      "options": [
+        "ଭାନୁଜୀ ଦାସ",
+        "ପୂର୍ଣ୍ଣ ଚନ୍ଦ୍ର ଦାସ",
+        "ଶାରଳା ଦାସ",
+        "ଜଗନ୍ନାଥ ଦାସ"
+      ],
+      "correctIndex": 2,
+      "explanation": "ଶାରଳା ଦାସ ଓଡ଼ିଆ ଭାଷାର ପ୍ରଥମ ରାମାୟଣ ରଚନା କରିଥିଲେ।",
+      "topicTag": "Ancient Odia Literature"
+    },
+    {
+      "id": "ai-ffb33f301af25d8d1a1d",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କାଳର କେଉଁ କବି ଶ୍ରୀ କୃଷ୍ଣ ଭକ୍ତ ଥିଲେ?",
+      "options": [
+        "ଜୟଦେବ",
+        "ଚିତ୍ତ ଦାସ",
+        "ମାର୍କଣ୍ଡେୟ ଦାସ",
+        "ଜଗନ୍ନାଥ ଦାସ"
+      ],
+      "correctIndex": 0,
+      "explanation": "ଜୟଦେବ ପଞ୍ଚସଖା କାଳର କବି ଥିଲେ ଯିଏ ଶ୍ରୀ କୃଷ୍ଣ ଭକ୍ତ ଥିଲେ।",
+      "topicTag": "Panchasakha, Medieval Odia Literature"
     }
   ]
 }
