@@ -1,8 +1,8 @@
 {
   "version": 1,
   "kind": "ai_generated_original_practice_not_pyq",
-  "updatedAt": "2026-12-01T14:40:36.011131+00:00",
-  "count": 43,
+  "updatedAt": "2026-12-01T20:38:19.222985+00:00",
+  "count": 49,
   "questions": [
     {
       "id": "ai-83c631a76db2e3b33aae",
@@ -605,6 +605,90 @@
       "correctIndex": 2,
       "explanation": "ପଞ୍ଚସଖା କବି ଜୟଦେବ ଦ୍ୱାଦଶ ଶତାବ୍ଦୀରେ ଜନ୍ମଗ୍ରହଣ କରିଥିଲେ।",
       "topicTag": "ପଞ୍ଚସଖା ଓ ପ୍ରାଚୀନ ମଧ୍ୟଯୁଗୀୟ ଓଡ଼ିଆ ସାହିତ୍ୟ"
+    },
+    {
+      "id": "ai-9b50534bae1761b6aedd",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କବିମାନଙ୍କ ମଧ୍ୟରୁ କେହେଁ ଓଡ଼ିଆ ଭାଷାର ପ୍ରଥମ ଅତିବଡ଼ କାଳ କବି ଥିଲେ?",
+      "options": [
+        "ସାରଳା ଦାସ",
+        "ଜଗନ୍ନାଥ ଦାସ",
+        "ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ",
+        "ଚୈତନ୍ୟ ଦାସ"
+      ],
+      "correctIndex": 0,
+      "explanation": "ସାରଳା ଦାସ ଓଡ଼ିଆ ଭାଷାର ପ୍ରଥମ ଅତିବଡ଼ କାଳ କବି ଥିଲେ।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
+    },
+    {
+      "id": "ai-2c06d3601ad56119672b",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କବିମାନଙ୍କ ମଧ୍ୟରୁ କେହେଁ ତତ୍ତ୍ୱାନୁଶୀଳନ କରି ଓଡ଼ିଆ ଭାଷାର ଗୁରୁତ୍ତ୍ୱ ପୂର୍ଣ ରଚନା କରିଛନ୍ତି?",
+      "options": [
+        "ଜଗନ୍ନାଥ ଦାସ",
+        "ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ",
+        "ଚୈତନ୍ୟ ଦାସ",
+        "ଯଶୋବନ୍ତ ଦାସ"
+      ],
+      "correctIndex": 1,
+      "explanation": "ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ ତତ୍ତ୍ୱାନୁଶୀଳନ କରି ଓଡ଼ିଆ ଭାଷାର ଗୁରୁତ୍ତ୍ୱ ପୂର୍ଣ ରଚନା କରିଛନ୍ତି।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
+    },
+    {
+      "id": "ai-5307f8249b457beeab34",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କବିମାନଙ୍କ ମଧ୍ୟରୁ କେହେଁ ଭକ୍ତି ଆନ୍ଦୋଳନ ପ୍ରତି ରଚନା କରିଛନ୍ତି?",
+      "options": [
+        "ଚୈତନ୍ୟ ଦାସ",
+        "ଜଗନ୍ନାଥ ଦାସ",
+        "ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ",
+        "ଯଶୋବନ୍ତ ଦାସ"
+      ],
+      "correctIndex": 0,
+      "explanation": "ଚୈତନ୍ୟ ଦାସ ଭକ୍ତି ଆନ୍ଦୋଳନ ପ୍ରତି ରଚନା କରିଛନ୍ତି।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
+    },
+    {
+      "id": "ai-abf14b830bbba7884662",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କବିମାନଙ୍କ ମଧ୍ୟରୁ କେହେଁ ଓଡ଼ିଆ ଭାଷାର ଅଗ୍ରଣୀ କାଳ କବି ଥିଲେ?",
+      "options": [
+        "ଜଗନ୍ନାଥ ଦାସ",
+        "ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ",
+        "ଚୈତନ୍ୟ ଦାସ",
+        "ଯଶୋବନ୍ତ ଦାସ"
+      ],
+      "correctIndex": 0,
+      "explanation": "ଜଗନ୍ନାଥ ଦାସ ଓଡ଼ିଆ ଭାଷାର ଅଗ୍ରଣୀ କାଳ କବି ଥିଲେ।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
+    },
+    {
+      "id": "ai-8767279a04e1bfaa03f1",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କବିମାନଙ୍କ ମଧ୍ୟରୁ କେହେଁ ଶ୍ରୀ ଚୈତନ୍ୟ ମହାପ୍ରଭୁଙ୍କ ଶିଷ୍ୟ ଥିଲେ?",
+      "options": [
+        "ଚୈତନ୍ୟ ଦାସ",
+        "ଜଗନ୍ନାଥ ଦାସ",
+        "ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ",
+        "ଯଶୋବନ୍ତ ଦାସ"
+      ],
+      "correctIndex": 2,
+      "explanation": "ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ ଶ୍ରୀ ଚୈତନ୍ୟ ମହାପ୍ରଭୁଙ୍କ ଶିଷ୍ୟ ଥିଲେ।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
+    },
+    {
+      "id": "ai-ac0593080d9925eb212e",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କବିମାନଙ୍କ ମଧ୍ୟରୁ କେହେଁ ଭକ୍ତି କାଳ କବି ଥିଲେ?",
+      "options": [
+        "ଚୈତନ୍ୟ ଦାସ",
+        "ଜଗନ୍ନାଥ ଦାସ",
+        "ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ",
+        "ଯଶୋବନ୍ତ ଦାସ"
+      ],
+      "correctIndex": 2,
+      "explanation": "ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ ଭକ୍ତି କାଳ କବି ଥିଲେ।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
     }
   ]
 }
