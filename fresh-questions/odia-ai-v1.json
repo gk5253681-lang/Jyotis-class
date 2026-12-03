@@ -1,8 +1,8 @@
 {
   "version": 1,
   "kind": "ai_generated_original_practice_not_pyq",
-  "updatedAt": "2026-12-02T20:34:36.754968+00:00",
-  "count": 49,
+  "updatedAt": "2026-12-03T03:03:36.812290+00:00",
+  "count": 58,
   "questions": [
     {
       "id": "ai-83c631a76db2e3b33aae",
@@ -688,6 +688,132 @@
       ],
       "correctIndex": 2,
       "explanation": "ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ ଭକ୍ତି କାଳ କବି ଥିଲେ।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
+    },
+    {
+      "id": "ai-569001d72965bf37dd25",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ସାରଳା ଦାସଙ୍କ ମହାଭାରତ ଓଡ଼ିଆ ସାହିତ୍ୟର କେଉଁ ଶ୍�େଣୀର ଅନ୍ତର୍ଗତ ?",
+      "options": [
+        "ପୌରାଣିକ",
+        "ଐତିହାସିକ",
+        "ପଞ୍ଚସଖା",
+        "ମଧ୍ୟଯୁଗୀୟ"
+      ],
+      "correctIndex": 3,
+      "explanation": "ସାରଳା ଦାସଙ୍କ ମହାଭାରତ ଓଡ଼ିଆ ସାହିତ୍ୟର ମଧ୍ୟଯୁଗୀୟ ଶ୍�େଣୀର ଅନ୍ତର୍ଗତ ।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
+    },
+    {
+      "id": "ai-d0bfccf036b16b2ddd2b",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କବିମାନଙ୍କ ମଧ୍ୟରୁ କେଉଁ ଜଣ ଥିଲେ ପ୍ରଥମ ?",
+      "options": [
+        "ଜଗନ୍ନାଥ ଦାସ",
+        "ବଳରାମ ଦାସ",
+        "ଚୈତନ୍ୟ ଦାସ",
+        "ସାରଳା ଦାସ"
+      ],
+      "correctIndex": 0,
+      "explanation": "ପଞ୍ଚସଖା କବିମାନଙ୍କ ମଧ୍ୟରୁ ଜଗନ୍ନାଥ ଦାସ ଥିଲେ ପ୍ରଥମ ।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
+    },
+    {
+      "id": "ai-ed5a7b4a232898ff96e3",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ଓଡ଼ିଆ ସାହିତ୍ୟର ପଞ୍ଚସଖା ଯୁଗ କେଉଁ ଶତାବ୍ଦୀର ?",
+      "options": [
+        "୧୫ ଶତାବ୍ଦୀ",
+        "୧୬ ଶତାବ୍ଦୀ",
+        "୧୭ ଶତାବ୍ଦୀ",
+        "୧୮ ଶତାବ୍ଦୀ"
+      ],
+      "correctIndex": 1,
+      "explanation": "ଓଡ଼ିଆ ସାହିତ୍ୟର ପଞ୍ଚସଖା ଯୁଗ ହେଉଛି ୧୬ ଶତାବ୍ଦୀ ।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
+    },
+    {
+      "id": "ai-c42e5f6d0c6c1fad499d",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ସାରଳା ଦାସ କେଉଁ ଗ୍ରନ୍ଥ ରଚନା କରି ଓଡ଼ିଆ ସାହିତ୍ୟକୁ ସମୃଦ୍ଧ କରିଛନ୍ତି ?",
+      "options": [
+        "ଚଣ୍ଡୀ ପୁରାଣ",
+        "ମହାଭାରତ",
+        "ବିଳଙ୍କ ରାମାୟଣ",
+        "ଲକ୍ଷ୍ମୀ ପୁରାଣ"
+      ],
+      "correctIndex": 1,
+      "explanation": "ସାରଳା ଦାସ ମହାଭାରତ ଗ୍ରନ୍ଥ ରଚନା କରି ଓଡ଼ିଆ ସାହିତ୍ୟକୁ ସମୃଦ୍ଧ କରିଛନ୍ତି ।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
+    },
+    {
+      "id": "ai-7887336052b6505561d0",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କବିମାନଙ୍କ ମଧ୍ୟରୁ କେଉଁ ଜଣ ଥିଲେ ଶ୍ରୀ ଚୈତନ୍ୟ ଦେବଙ୍କ ଶିଷ୍ୟ ?",
+      "options": [
+        "ଜଗନ୍ନାଥ ଦାସ",
+        "ବଳରାମ ଦାସ",
+        "ଚୈତନ୍ୟ ଦାସ",
+        "ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ"
+      ],
+      "correctIndex": 3,
+      "explanation": "ପଞ୍ଚସଖା କବିମାନଙ୍କ ମଧ୍ୟରୁ ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ ଥିଲେ ଶ୍ରୀ ଚୈତନ୍ୟ ଦେବଙ୍କ ଶିଷ୍ୟ ।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
+    },
+    {
+      "id": "ai-18c7a7b322fadce14b5c",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ଓଡ଼ିଆ ସାହିତ୍ୟର ମଧ୍ୟଯୁଗ କେଉଁ ଶତାବ୍ଦୀର ?",
+      "options": [
+        "୧୨ ଶତାବ୍ଦୀ",
+        "୧୩ ଶତାବ୍ଦୀ",
+        "୧୪ ଶତାବ୍ଦୀ",
+        "୧୫ ଶତାବ୍ଦୀ"
+      ],
+      "correctIndex": 2,
+      "explanation": "ଓଡ଼ିଆ ସାହିତ୍ୟର ମଧ୍ୟଯୁଗ ହେଉଛି ୧୪ ଶତାବ୍ଦୀ ।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
+    },
+    {
+      "id": "ai-cb1d672778f621e898b1",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କବିମାନଙ୍କ ମଧ୍ୟରୁ କେଉଁ ଜଣ ଥିଲେ ଶ୍ରୀ ଜଗନ୍ନାଥ ମନ୍ଦିରର ପାରିଚା ?",
+      "options": [
+        "ଜଗନ୍ନାଥ ଦାସ",
+        "ବଳରାମ ଦାସ",
+        "ଚୈତନ୍ୟ ଦାସ",
+        "ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ"
+      ],
+      "correctIndex": 0,
+      "explanation": "ପଞ୍ଚସଖା କବିମାନଙ୍କ ମଧ୍ୟରୁ ଜଗନ୍ନାଥ ଦାସ ଥିଲେ ଶ୍ରୀ ଜଗନ୍ନାଥ ମନ୍ଦିରର ପାରିଚା ।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
+    },
+    {
+      "id": "ai-762bf085ffa2caa21442",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ଓଡ଼ିଆ ସାହିତ୍ୟର ପ୍ରଥମ ମହାକାବ୍ୟ କେଉଁଠାରୁ ଆରମ୍ଭ ହୋଇଛି ?",
+      "options": [
+        "ଚଉଦ ଶତାବ୍ଦୀ",
+        "ପଞ୍ଚଦଶ ଶତାବ୍ଦୀ",
+        "ଷୋଡଶ ଶତାବ୍ଦୀ",
+        "ସପ୍ତଦଶ ଶତାବ୍ଦୀ"
+      ],
+      "correctIndex": 0,
+      "explanation": "ଓଡ଼ିଆ ସାହିତ୍ୟର ପ୍ରଥମ ମହାକାବ୍ୟ ଚଉଦ ଶତାବ୍ଦୀରୁ ଆରମ୍ଭ ହୋଇଛି ।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
+    },
+    {
+      "id": "ai-df45e8de69faaf6be9b1",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ଓଡ଼ିଆ ସାହିତ୍ୟର ମଧ୍ୟଯୁଗ କେଉଁ କବି ଦ୍ୱାରା ଆରମ୍ଭ ହୋଇଛି ?",
+      "options": [
+        "ସାରଳା ଦାସ",
+        "ଜଗନ୍ନାଥ ଦାସ",
+        "ବଳରାମ ଦାସ",
+        "ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ"
+      ],
+      "correctIndex": 0,
+      "explanation": "ଓଡ଼ିଆ ସାହିତ୍ୟର ମଧ୍ୟଯୁଗ ସାରଳା ଦାସ ଦ୍ୱାରା ଆରମ୍ଭ ହୋଇଛି ।",
       "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
     }
   ]
