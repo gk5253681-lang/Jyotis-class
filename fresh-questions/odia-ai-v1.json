@@ -1,8 +1,8 @@
 {
   "version": 1,
   "kind": "ai_generated_original_practice_not_pyq",
-  "updatedAt": "2026-12-03T03:03:36.812290+00:00",
-  "count": 58,
+  "updatedAt": "2026-12-03T09:11:24.219705+00:00",
+  "count": 68,
   "questions": [
     {
       "id": "ai-83c631a76db2e3b33aae",
@@ -814,6 +814,146 @@
       ],
       "correctIndex": 0,
       "explanation": "ଓଡ଼ିଆ ସାହିତ୍ୟର ମଧ୍ୟଯୁଗ ସାରଳା ଦାସ ଦ୍ୱାରା ଆରମ୍ଭ ହୋଇଛି ।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
+    },
+    {
+      "id": "ai-23e8c2b59263d82f2fb2",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କବିମାନଙ୍କ ମଧ୍ୟରୁ କେଉଁ ଜଣ ଚିତ୍ରକାର ଭାବରେ ମଧ୍ୟ ପରିଚିତ ?",
+      "options": [
+        "ସାରଳା ଦାସ",
+        "ଜଗନ୍ନାଥ ଦାସ",
+        "ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ",
+        "ଚୈତନ୍ୟ ଦାସ"
+      ],
+      "correctIndex": 1,
+      "explanation": "ଜଗନ୍ନାଥ ଦାସ ଚିତ୍ରକାର ଭାବରେ ମଧ୍ୟ ପରିଚିତ ।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
+    },
+    {
+      "id": "ai-0d47cad4a77fcb5ec643",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ସାରଳା ଦାସଙ୍କ ରଚନା ମଧ୍ୟରୁ କେଉଁ ଗ୍ରନ୍ଥ ଅଧିକ ପ୍ରସିଦ୍ଧ ?",
+      "options": [
+        "ଚଣ୍ଡୀ ପୁରାଣ",
+        "ମହାଭାରତ",
+        "ଵିଲଙ୍କ ରାମାୟଣ",
+        "ଲକ୍ଷ୍ମୀ ପୁରାଣ"
+      ],
+      "correctIndex": 3,
+      "explanation": "ଲକ୍ଷ୍ମୀ ପୁରାଣ ସାରଳା ଦାସଙ୍କ ରଚନା ମଧ୍ୟରୁ ଅଧିକ ପ୍ରସିଦ୍ଧ ।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
+    },
+    {
+      "id": "ai-7d8a418cb99bc284b596",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କବିମାନଙ୍କ ମଧ୍ୟରୁ କେଉଁ ଜଣ ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ ?",
+      "options": [
+        "ଜଗନ୍ନାଥ ଦାସ",
+        "ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ",
+        "ଚୈତନ୍ୟ ଦାସ",
+        "ଯଶୋବର ଦାସ"
+      ],
+      "correctIndex": 1,
+      "explanation": "ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ ପଞ୍ଚସଖା କବିମାନଙ୍କ ମଧ୍ୟରୁ ଅନ୍ୟତମ ।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
+    },
+    {
+      "id": "ai-335c063aed0f2d96efab",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କବି କେଉଁ ଶତାବ୍ଦୀର ?",
+      "options": [
+        "୧୨ ଶ ଶତାବ୍ଦୀ",
+        "୧୫ ଶ ଶତାବ୍ଦୀ",
+        "୧୬ ଶ ଶତାବ୍ଦୀ",
+        "୧୭ ଶ ଶତାବ୍ଦୀ"
+      ],
+      "correctIndex": 1,
+      "explanation": "ପଞ୍ଚସଖା କବି ୧୫ ଶ ଶତାବ୍ଦୀର ।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
+    },
+    {
+      "id": "ai-d87fcaec3d1983439afd",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ଚୈତନ୍ୟ ଦାସ କେଉଁ ଗ୍ରନ୍ଥ ରଚନା କରିଛନ୍ତି ?",
+      "options": [
+        "ଚୈତନ୍ୟ ଭାଗବତ",
+        "ଶ୍ରୀ କୃଷ୍ଣ କିରତନ",
+        "ଲକ୍ଷ୍ମୀ ପୁରାଣ",
+        "ଚଣ୍ଡୀ ପୁରାଣ"
+      ],
+      "correctIndex": 0,
+      "explanation": "ଚୈତନ୍ୟ ଦାସ ଚୈତନ୍ୟ ଭାଗବତ ରଚନା କରିଛନ୍ତି ।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
+    },
+    {
+      "id": "ai-859d63ca3437ea8acc3b",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କବି କେଉଁ ଦେବତାଙ୍କ ଉପାସକ ଥିଲେ ?",
+      "options": [
+        "ଜଗନ୍ନାଥ",
+        "ଚୈତନ୍ୟ",
+        "ଶିବ",
+        "କୃଷ୍ଣ"
+      ],
+      "correctIndex": 1,
+      "explanation": "ପଞ୍ଚସଖା କବି ଚୈତନ୍ୟ ଦେବଙ୍କ ଉପାସକ ଥିଲେ ।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
+    },
+    {
+      "id": "ai-226e6f25fbd40ddcf8c1",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ କେଉଁ ଗ୍ରନ୍ଥ ରଚନା କରିଛନ୍ତି ?",
+      "options": [
+        "ହରିବଂଶ",
+        "ଶୂନ୍ୟ ସମାଧି",
+        "ଚୈତନ୍ୟ ଭାଗବତ",
+        "ଲକ୍ଷ୍ମୀ ପୁରାଣ"
+      ],
+      "correctIndex": 1,
+      "explanation": "ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ ଶୂନ୍ୟ ସମାଧି ରଚନା କରିଛନ୍ତି ।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
+    },
+    {
+      "id": "ai-16c2beeeeba28e1b37d7",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କବି କେଉଁ ଶୈଳୀର କବି ଥିଲେ ?",
+      "options": [
+        "ଭକ୍ତି ଶୈଳୀ",
+        "ଶୃଙ୍ଗାର ଶୈଳୀ",
+        "ଦାର୍ଶନିକ ଶୈଳୀ",
+        "ଐତିହାସିକ ଶୈଳୀ"
+      ],
+      "correctIndex": 0,
+      "explanation": "ପଞ୍ଚସଖା କବି ଭକ୍ତି ଶୈଳୀର କବି ଥିଲେ ।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
+    },
+    {
+      "id": "ai-fdd6c8f091e59d10d59b",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କବି କେଉଁ ଭାଷାର କବି ଥିଲେ ?",
+      "options": [
+        "ଓଡ଼ିଆ",
+        "ସଂସ୍କୃତ",
+        "ହିନ୍ଦୀ",
+        "ବଙ୍ଗଳା"
+      ],
+      "correctIndex": 0,
+      "explanation": "ପଞ୍ଚସଖା କବି ଓଡ଼ିଆ ଭାଷାର କବି ଥିଲେ ।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
+    },
+    {
+      "id": "ai-fa3ee96fb596a56f1ffa",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କବି କେଉଁ ଯୁଗର ପ୍ରତିନିଧି ?",
+      "options": [
+        "ପ୍ରାଚୀନ ଯୁଗ",
+        "ମଧ୍ୟଯୁଗ",
+        "ଆଧୁନିକ ଯୁଗ",
+        "ଉତ୍ତର ଆଧୁନିକ ଯୁଗ"
+      ],
+      "correctIndex": 1,
+      "explanation": "ପଞ୍ଚସଖା କବି ମଧ୍ୟଯୁଗର ପ୍ରତିନିଧି ।",
       "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
     }
   ]
