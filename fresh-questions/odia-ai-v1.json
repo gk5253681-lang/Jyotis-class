@@ -1,8 +1,8 @@
 {
   "version": 1,
   "kind": "ai_generated_original_practice_not_pyq",
-  "updatedAt": "2026-12-04T08:01:20.251469+00:00",
-  "count": 68,
+  "updatedAt": "2026-12-04T13:53:41.049465+00:00",
+  "count": 74,
   "questions": [
     {
       "id": "ai-83c631a76db2e3b33aae",
@@ -954,6 +954,90 @@
       ],
       "correctIndex": 1,
       "explanation": "ପଞ୍ଚସଖା କବି ମଧ୍ୟଯୁଗର ପ୍ରତିନିଧି ।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
+    },
+    {
+      "id": "ai-cba72aea9c2ac03afb72",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କବିମାନଙ୍କ ମଧ୍ୟରୁ କେହେଁ ଅନ୍ୟତମ ଥିଲେ?",
+      "options": [
+        "ସାରଳା ଦାସ",
+        "ଜଗନ୍ନାଥ ଦାସ",
+        "ଚିତୈ ଦାସ",
+        "ବଳରାମ ଦାସ"
+      ],
+      "correctIndex": 1,
+      "explanation": "ପଞ୍ଚସଖା କବିମାନଙ୍କ ମଧ୍ୟରୁ ଜଗନ୍ନାଥ ଦାସ ଜଣେ ଥିଲେ।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
+    },
+    {
+      "id": "ai-6020d66ca8e7521d9fa3",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କବିମାନଙ୍କ ରଚନା କେଉଁ ଶୈଳୀର?",
+      "options": [
+        "ଭକ୍ତି ଶୈଳୀ",
+        "ଭାଷା ଶୈଳୀ",
+        "ପ୍ରେମ ଶୈଳୀ",
+        "ଯୁଦ୍ଧ ଶୈଳୀ"
+      ],
+      "correctIndex": 0,
+      "explanation": "ପଞ୍ଚସଖା କବିମାନଙ୍କ ରଚନା ଭକ୍ତି ଶୈଳୀର।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
+    },
+    {
+      "id": "ai-baba5a506897e8a10fb1",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ସାରଳା ଦାସ କେଉଁ ଗ୍ରନ୍ଥର ରଚୟିତା?",
+      "options": [
+        "ମହାଭାରତ",
+        "ରାମାୟଣ",
+        "ଭାଗବତ",
+        "ଚଣ୍ଡୀ ପୁରାଣ"
+      ],
+      "correctIndex": 0,
+      "explanation": "ସାରଳା ଦାସ ମହାଭାରତ ଗ୍ରନ୍ଥର ରଚୟିତା।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
+    },
+    {
+      "id": "ai-4fb1d27b07902db25e2f",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କବିମାନଙ୍କ ମଧ୍ୟରୁ କେହେଁ ଚିତ୍ରକାର ଥିଲେ?",
+      "options": [
+        "ଜଗନ୍ନାଥ ଦାସ",
+        "ଚିତ୍ର ଦାସ",
+        "ବଳରାମ ଦାସ",
+        "ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ"
+      ],
+      "correctIndex": 1,
+      "explanation": "ପଞ୍ଚସଖା କବିମାନଙ୍କ ମଧ୍ୟରୁ ଚିତ୍ର ଦାସ ଚିତ୍ରକାର ଥିଲେ।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
+    },
+    {
+      "id": "ai-06678316b432bf2e49b5",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ସାରଳା ଦାସଙ୍କ ରଚିତ ମହାଭାରତ କେଉଁ ଶତାବ୍ଦୀର?",
+      "options": [
+        "୧୫ ଶ ଶତାବ୍ଦୀ",
+        "୧୬ ଶ ଶତାବ୍ଦୀ",
+        "୧୭ ଶ ଶତାବ୍ଦୀ",
+        "୧୮ ଶ ଶତାବ୍ଦୀ"
+      ],
+      "correctIndex": 0,
+      "explanation": "ସାରଳା ଦାସଙ୍କ ରଚିତ ମହାଭାରତ ୧୫ ଶ ଶତାବ୍ଦୀର।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
+    },
+    {
+      "id": "ai-bb594be6cdd77b1d449f",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ସାରଳା ଦାସ କେଉଁ ଗ୍ରାମର ଅଧିବାସୀ ଥିଲେ?",
+      "options": [
+        "କନିକା",
+        "ତିଗିରିଆ",
+        "ଥକୁରଗଡ଼",
+        "ଜଗତସିଂହପୁର"
+      ],
+      "correctIndex": 1,
+      "explanation": "ସାରଳା ଦାସ ତିଗିରିଆ ଗ୍ରାମର ଅଧିବାସୀ ଥିଲେ।",
       "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
     }
   ]
