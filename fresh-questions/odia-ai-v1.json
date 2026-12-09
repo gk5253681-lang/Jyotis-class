@@ -1,8 +1,8 @@
 {
   "version": 1,
   "kind": "ai_generated_original_practice_not_pyq",
-  "updatedAt": "2026-12-09T08:29:11.920962+00:00",
-  "count": 98,
+  "updatedAt": "2026-12-09T14:25:06.470630+00:00",
+  "count": 107,
   "questions": [
     {
       "id": "ai-83c631a76db2e3b33aae",
@@ -1375,6 +1375,132 @@
       "correctIndex": 1,
       "explanation": "ସାରଳା ଦାସ ଓଡ଼ିଆ ସାହିତ୍ୟର ପ୍ରଥମ ମହାକାବ୍ୟ ରଚନା କରିଛନ୍ତି।",
       "topicTag": "ପ୍ରାଚୀନ ଓଡ଼ିଆ ସାହିତ୍ୟ"
+    },
+    {
+      "id": "ai-7c003ecef886627c43d6",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ସାରଳା ଦାସଙ୍କ ରଚନା ମହାଭାରତର କେଉଁ ପାତ୍ର ଉପରେ ଅଧିକ ପ୍ରଭାବ ପଡ଼ିଛି?",
+      "options": [
+        "ଅର୍ଜୁନ",
+        "ଭୀମ",
+        "ଦ୍ରୋଣାଚାର୍ଯ୍ୟ",
+        "କୃଷ୍ଣ"
+      ],
+      "correctIndex": 3,
+      "explanation": "ସାରଳା ଦାସଙ୍କ ରଚନା ମହାଭାରତର କୃଷ୍ଣ ପାତ୍ର ଉପରେ ଅଧିକ ପ୍ରଭାବ ପଡ଼ିଛି।",
+      "topicTag": "Sarala Das, Ancient Odia Literature"
+    },
+    {
+      "id": "ai-990faf1180c1c6ed088b",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କବିମାନଙ୍କ ମଧ୍ୟରୁ କେଉଁ ଜଣ ଶିଶୁ କବି ଭାବରେ ପରିଚିତ?",
+      "options": [
+        "ଜଗନ୍ନାଥ ଦାସ",
+        "ଗୋପାଳ କରୁଣା",
+        "ଚୈତନ୍ୟ ଦାସ",
+        "ସାକ୍ଷୀଗୋପାଳ"
+      ],
+      "correctIndex": 2,
+      "explanation": "ପଞ୍ଚସଖା କବିମାନଙ୍କ ମଧ୍ୟରୁ ଚୈତନ୍ୟ ଦାସ ଶିଶୁ କବି ଭାବରେ ପରିଚିତ।",
+      "topicTag": "Panchasakha, Medieval Odia Literature"
+    },
+    {
+      "id": "ai-2ccac40ddbd2a96f35a4",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କବିମାନଙ୍କ ରଚନା ମଧ୍ୟରୁ କେଉଁଟି ଅତ୍ୟନ୍ତ ପ୍ରସିଦ୍ଧ?",
+      "options": [
+        "ଚୈତନ୍ୟ ଭାଗବତ",
+        "ଜଗନ୍ନାଥ ଭାଗବତ",
+        "ଗୋପାଳ ଭାଗବତ",
+        "ଅଚ୍ୟୁତାନନ୍ଦ ଭାଗବତ"
+      ],
+      "correctIndex": 1,
+      "explanation": "ପଞ୍ଚସଖା କବିମାନଙ୍କ ରଚନା ମଧ୍ୟରୁ ଜଗନ୍ନାଥ ଭାଗବତ ଅତ୍ୟନ୍ତ ପ୍ରସିଦ୍ଧ।",
+      "topicTag": "Panchasakha, Medieval Odia Literature"
+    },
+    {
+      "id": "ai-6b7fa3ec5eeab2ab10df",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ସାରଳା ଦାସଙ୍କ ରଚନା ମଧ୍ୟରୁ କେଉଁଟି ଅତ୍ୟନ୍ତ ପ୍ରଚଳିତ?",
+      "options": [
+        "ମହାଭାରତ",
+        "ଚଣ୍ଡୀ ପୁରାଣ",
+        "ଲୀଳା ବିଲାସ",
+        "ଵିଲଙ୍କ ରାମାୟଣ"
+      ],
+      "correctIndex": 0,
+      "explanation": "ସାରଳା ଦାସଙ୍କ ରଚନା ମଧ୍ୟରୁ ମହାଭାରତ ଅତ୍ୟନ୍ତ ପ୍ରଚଳିତ।",
+      "topicTag": "Sarala Das, Ancient Odia Literature"
+    },
+    {
+      "id": "ai-832972039128c053b4a8",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କବିମାନଙ୍କ ମଧ୍ୟରୁ କେଉଁ ଜଣ ଭକ୍ତି ଆନ୍ଦୋଳନର ପ୍ରମୁଖ ନେତା?",
+      "options": [
+        "ଜଗନ୍ନାଥ ଦାସ",
+        "ଚୈତନ୍ୟ ଦାସ",
+        "ଗୋପାଳ କରୁଣା",
+        "ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ"
+      ],
+      "correctIndex": 3,
+      "explanation": "ପଞ୍ଚସଖା କବିମାନଙ୍କ ମଧ୍ୟରୁ ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ ଭକ୍ତି ଆନ୍ଦୋଳନର ପ୍ରମୁଖ ନେତା।",
+      "topicTag": "Panchasakha, Medieval Odia Literature"
+    },
+    {
+      "id": "ai-3f97e6a983925c22f2ce",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ଓଡ଼ିଆ ସାହିତ୍ୟର ପ୍ରଥମ ଗୀତ କାର କେଉଁଟି?",
+      "options": [
+        "ଜଗନ୍ନାଥ ଦାସ",
+        "ଚୈତନ୍ୟ ଦାସ",
+        "ଗୋପାଳ କରୁଣା",
+        "ଜୟଦେବ"
+      ],
+      "correctIndex": 3,
+      "explanation": "ଓଡ଼ିଆ ସାହିତ୍ୟର ପ୍ରଥମ ଗୀତ କାର ଜୟଦେବ।",
+      "topicTag": "Ancient Odia Literature"
+    },
+    {
+      "id": "ai-6fe0be70a82926f7ce3b",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କବିମାନଙ୍କ ରଚନା ମଧ୍ୟରୁ କେଉଁଟି ଅତ୍ୟନ୍ତ ପ୍ରଭାବଶାଳୀ?",
+      "options": [
+        "ଚୈତନ୍ୟ ଭାଗବତ",
+        "ଜଗନ୍ନାଥ ଭାଗବତ",
+        "ଗୋପାଳ ଭାଗବତ",
+        "ଅଚ୍ୟୁତାନନ୍ଦ ଭାଗବତ"
+      ],
+      "correctIndex": 1,
+      "explanation": "ପଞ୍ଚସଖା କବିମାନଙ୍କ ରଚନା ମଧ୍ୟରୁ ଜଗନ୍ନାଥ ଭାଗବତ ଅତ୍ୟନ୍ତ ପ୍ରଭାବଶାଳୀ।",
+      "topicTag": "Panchasakha, Medieval Odia Literature"
+    },
+    {
+      "id": "ai-5adfae8d105fa1b0acde",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ସାରଳା ଦାସଙ୍କ ରଚନା ମଧ୍ୟରୁ କେଉଁଟି ଅତ୍ୟନ୍ତ ପ୍ରସିଦ୍ଧ?",
+      "options": [
+        "ମହାଭାରତ",
+        "ଚଣ୍ଡୀ ପୁରାଣ",
+        "ଲୀଳା ବିଲାସ",
+        "ଵିଲଙ୍କ ରାମାୟଣ"
+      ],
+      "correctIndex": 0,
+      "explanation": "ସାରଳା ଦାସଙ୍କ ରଚନା ମଧ୍ୟରୁ ମହାଭାରତ ଅତ୍ୟନ୍ତ ପ୍ରସିଦ୍ଧ।",
+      "topicTag": "Sarala Das, Ancient Odia Literature"
+    },
+    {
+      "id": "ai-0abbb158cc08755dc31f",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କବିମାନଙ୍କ ମଧ୍ୟରୁ କେଉଁ ଜଣ ଓଡ଼ିଆ ସାହିତ୍ୟର ପ୍ରଥମ କାଳର ପ୍ରତିନିଧି?",
+      "options": [
+        "ଜଗନ୍ନାଥ ଦାସ",
+        "ଚୈତନ୍ୟ ଦାସ",
+        "ଗୋପାଳ କରୁଣା",
+        "ଜୟଦେବ"
+      ],
+      "correctIndex": 3,
+      "explanation": "ପଞ୍ଚସଖା କବିମାନଙ୍କ ମଧ୍ୟରୁ ଜୟଦେବ ଓଡ଼ିଆ ସାହିତ୍ୟର ପ୍ରଥମ କାଳର ପ୍ରତିନିଧି।",
+      "topicTag": "Panchasakha, Ancient Odia Literature"
     }
   ]
 }
