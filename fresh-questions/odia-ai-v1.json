@@ -1,8 +1,8 @@
 {
   "version": 1,
   "kind": "ai_generated_original_practice_not_pyq",
-  "updatedAt": "2026-12-12T13:55:22.985369+00:00",
-  "count": 115,
+  "updatedAt": "2026-12-12T19:48:24.863343+00:00",
+  "count": 119,
   "questions": [
     {
       "id": "ai-83c631a76db2e3b33aae",
@@ -1613,6 +1613,62 @@
       "correctIndex": 0,
       "explanation": "ପଞ୍ଚସଖା କବିମାନେ ଓଡ଼ିଆ ଭାଷା ଉପରେ ପ୍ରଭାବ ପକାଇଛନ୍ତି।",
       "topicTag": "ସାରଳା ଦାସ, ପଞ୍ଚସଖା, ପ୍ରାଚୀନ ଓ ମଧ୍ୟଯୁଗୀନ ଓଡ଼ିଆ ସାହିତ୍ୟ"
+    },
+    {
+      "id": "ai-76f3bba8ebb12e64cfd7",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ସାରଳା ଦାସଙ୍କ ରଚନା ମଧ୍ୟରୁ ଗୋଟିଏ ହେଉଛି",
+      "options": [
+        "ଚିତ୍ରକାରବାରତ",
+        "ମହାଭାରତ",
+        "ବିଲ୍ଵମଙ୍ଗଳ",
+        "ଲୀଳା ବିଲାସ"
+      ],
+      "correctIndex": 1,
+      "explanation": "ସାରଳା ଦାସ ମହାଭାରତ ରଚନା କରିଥିଲେ",
+      "topicTag": "Sarala Das, Ancient Odia Literature"
+    },
+    {
+      "id": "ai-78f72dca21add1f5d685",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା ମଧ୍ୟରେ କାହାକୁ ଅନ୍ୟତମ କବି କୁହାଯାଏ",
+      "options": [
+        "ଜୟଦେବ",
+        "ଚିତ୍ତ ଦାସ",
+        "ଭକ୍ତ ଚରଣ",
+        "ଦାଶ ଗୋସାଇଁ"
+      ],
+      "correctIndex": 0,
+      "explanation": "ପଞ୍ଚସଖା ମଧ୍ୟରେ ଜୟଦେବ ଜଣେ ପ୍ରମୁଖ କବି",
+      "topicTag": "Panchasakha, Medieval Odia Literature"
+    },
+    {
+      "id": "ai-7b437428924f2175d641",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କବିମାନଙ୍କ ମଧ୍ୟରୁ ଜଣେ ଥିଲେ",
+      "options": [
+        "ଜୟଦେବ",
+        "ଚିତ୍ତ ଦାସ",
+        "ଭକ୍ତ ଚରଣ",
+        "ଅନନ୍ତ ଦାସ"
+      ],
+      "correctIndex": 3,
+      "explanation": "ପଞ୍ଚସଖା କବିମାନଙ୍କ ମଧ୍ୟରୁ ଅନନ୍ତ ଦାସ ଜଣେ ଥିଲେ",
+      "topicTag": "Panchasakha, Medieval Odia Literature"
+    },
+    {
+      "id": "ai-cf94c4a101274606ddb3",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ଓଡ଼ିଆ ସାହିତ୍ୟର ପ୍ରଥମ ଯୁଗ କେଉଁଠାରୁ ଆରମ୍ଭ ହୋଇଥିଲା",
+      "options": [
+        "ଖ୍ରୀଷ୍ଟପୂର୍ବ ୧୦୦୦",
+        "ଖ୍ରୀଷ୍ଟପୂର୍ବ ୫୦୦",
+        "ଖ୍ରୀଷ୍ଟାବ୍ଦ ୧୦୦୦",
+        "ଖ୍ରୀଷ୍ଟାବ୍ଦ ୧୫୦୦"
+      ],
+      "correctIndex": 2,
+      "explanation": "ଓଡ଼ିଆ ସାହିତ୍ୟର ପ୍ରଥମ ଯୁଗ ଖ୍ରୀଷ୍ଟାବ୍ଦ ୧୦୦୦ରୁ ଆରମ୍ଭ ହୋଇଥିଲା",
+      "topicTag": "Ancient Odia Literature"
     }
   ]
 }
