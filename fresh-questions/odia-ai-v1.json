@@ -1,8 +1,8 @@
 {
   "version": 1,
   "kind": "ai_generated_original_practice_not_pyq",
-  "updatedAt": "2026-12-16T13:30:25.506544+00:00",
-  "count": 124,
+  "updatedAt": "2026-12-16T19:12:11.545783+00:00",
+  "count": 131,
   "questions": [
     {
       "id": "ai-83c631a76db2e3b33aae",
@@ -1739,6 +1739,104 @@
       "correctIndex": 0,
       "explanation": "ଓଡ଼ିଆ ସାହିତ୍ୟ ଇତିହାସର ପ୍ରଥମ ଯୁଗ ପ୍ରାଚୀନ ଯୁଗ",
       "topicTag": "ଓଡ଼ିଆ ସାହିତ୍ୟ"
+    },
+    {
+      "id": "ai-887886dea851fa94a9bb",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କବିଙ୍କ ମଧ୍ୟରୁ କେଉଁମାନେ ଓଡ଼ିଆ ସାହିତ୍ୟର ପ୍ରଥମ ଯୁଗ ପାଇଁ ଦାୟୀ?",
+      "options": [
+        "ସାରଳା ଦାସ",
+        "ପଞ୍ଚସଖା",
+        "ଜଗନ୍ନାଥ ଦାସ",
+        "ଅନ୍ୟ କବି"
+      ],
+      "correctIndex": 1,
+      "explanation": "ପଞ୍ଚସଖା କବିମାନେ ଓଡ଼ିଆ ସାହିତ୍ୟର ପ୍ରଥମ ଯୁଗ ପାଇଁ ଦାୟୀ।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
+    },
+    {
+      "id": "ai-998d4e53999ccfc600b0",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କବିଙ୍କ ମଧ୍ୟରୁ କେଉଁ ଜଣ ଜଣା ଓଡ଼ିଆ କବି?",
+      "options": [
+        "ଜଗନ୍ନାଥ ଦାସ",
+        "ବଳରାମ ଦାସ",
+        "ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ",
+        "ଯଶୋବନ୍ତ ଦାସ"
+      ],
+      "correctIndex": 1,
+      "explanation": "ପଞ୍ଚସଖା କବିଙ୍କ ମଧ୍ୟରୁ ବଳରାମ ଦାସ ଜଣା ଓଡ଼ିଆ କବି।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
+    },
+    {
+      "id": "ai-bdea21ad4b2855229586",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ଓଡ଼ିଆ ଭାଷାର ପ୍ରଥମ ଶିଶୁ ପୁସ୍ତକ କେଉଁଟି?",
+      "options": [
+        "ଲକ୍ଷ୍ମୀ ପୁଜା",
+        "ଚିଲିକା",
+        "ମାଳତୀ ମାନସ",
+        "ଲକ୍ଷ୍ମୀ ପୁରାଣ"
+      ],
+      "correctIndex": 3,
+      "explanation": "ଲକ୍ଷ୍ମୀ ପୁରାଣ ଓଡ଼ିଆ ଭାଷାର ପ୍ରଥମ ଶିଶୁ ପୁସ୍ତକ।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
+    },
+    {
+      "id": "ai-ca4d5cdd9aab9fc8ee0b",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ଓଡ଼ିଆ ଭାଷାର ପ୍ରଥମ ଲକ୍ଷ୍ମୀ ପୁରାଣ କେଉଁ କବି ରଚନା କରିଥିଲେ?",
+      "options": [
+        "ଜଗନ୍ନାଥ ଦାସ",
+        "ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ",
+        "ବଳରାମ ଦାସ",
+        "ସାରଳା ଦାସ"
+      ],
+      "correctIndex": 3,
+      "explanation": "ସାରଳା ଦାସ ଓଡ଼ିଆ ଭାଷାର ପ୍ରଥମ ଲକ୍ଷ୍ମୀ ପୁରାଣ ରଚନା କରିଥିଲେ।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
+    },
+    {
+      "id": "ai-f503613cbb25feabb97b",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କବି କେଉଁ କବି ଗୋଷ୍ଠୀ?",
+      "options": [
+        "ପଞ୍ଚକ",
+        "ପଞ୍ଚରତ୍ନ",
+        "ପଞ୍ଚସଖା",
+        "ପଞ୍ଚମହାକବି"
+      ],
+      "correctIndex": 2,
+      "explanation": "ପଞ୍ଚସଖା କବି ପଞ୍ଚସଖା କବି ଗୋଷ୍ଠୀ।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
+    },
+    {
+      "id": "ai-071d14e4b8f1c8096b05",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ଓଡ଼ିଆ ଭାଷାର ପ୍ରଥମ ମହାଭାରତ କେଉଁ କବି ରଚନା କରିଥିଲେ?",
+      "options": [
+        "ଜଗନ୍ନାଥ ଦାସ",
+        "ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ",
+        "ବଳରାମ ଦାସ",
+        "ସାରଳା ଦାସ"
+      ],
+      "correctIndex": 3,
+      "explanation": "ସାରଳା ଦାସ ଓଡ଼ିଆ ଭାଷାର ପ୍ରଥମ ମହାଭାରତ ରଚନା କରିଥିଲେ।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
+    },
+    {
+      "id": "ai-df286b35cb590e7ccb07",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କବି କେଉଁ କାଳର କବି?",
+      "options": [
+        "ପ୍ରାଚୀନ କାଳ",
+        "ମଧ୍ୟ କାଳ",
+        "ଆଧୁନିକ କାଳ",
+        "ଆଧୁନିକୋତ୍ତର କାଳ"
+      ],
+      "correctIndex": 1,
+      "explanation": "ପଞ୍ଚସଖା କବି ମଧ୍ୟ କାଳ କାଳର କବି।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
     }
   ]
 }
