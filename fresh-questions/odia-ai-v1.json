@@ -1,8 +1,8 @@
 {
   "version": 1,
   "kind": "ai_generated_original_practice_not_pyq",
-  "updatedAt": "2026-12-17T19:14:28.004736+00:00",
-  "count": 131,
+  "updatedAt": "2026-12-18T01:31:38.825253+00:00",
+  "count": 140,
   "questions": [
     {
       "id": "ai-83c631a76db2e3b33aae",
@@ -1837,6 +1837,132 @@
       "correctIndex": 1,
       "explanation": "ପଞ୍ଚସଖା କବି ମଧ୍ୟ କାଳ କାଳର କବି।",
       "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
+    },
+    {
+      "id": "ai-1fe2ae13de957dda0694",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କେମାନେ ଥିଲେ ?",
+      "options": [
+        "ପାଞ୍ଚ ଜଣ ଭକ୍ତ କବି",
+        "ପାଞ୍ଚ ଜଣ ମହାନ ରାଜା",
+        "ପାଞ୍ଚ ଜଣ ଶିକ୍ଷକ",
+        "ପାଞ୍ଚ ଜଣ ଶାସକ"
+      ],
+      "correctIndex": 0,
+      "explanation": "ପଞ୍ଚସଖା ପାଞ୍ଚ ଜଣ ଭକ୍ତ କବି ଥିଲେ ।",
+      "topicTag": "Panchasakha, Odia Literature"
+    },
+    {
+      "id": "ai-b09963778f231f1dd382",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ଓଡ଼ିଆ ଭାଷାର ପ୍ରଥମ ରଚନା କେଉଁଠି ମିଳେ ?",
+      "options": [
+        "ପୁରୀ",
+        "କଟକ",
+        "�୍ରହ୍ମପୁର",
+        "ନେପାଳ"
+      ],
+      "correctIndex": 0,
+      "explanation": "ଓଡ଼ିଆ ଭାଷାର ପ୍ରଥମ ରଚନା ପୁରୀ ଅଞ୍ଚଳରେ ମିଳିଛି ।",
+      "topicTag": "Odia Language, Ancient Odia Literature"
+    },
+    {
+      "id": "ai-240cb38bb42dc9737f12",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ମଧ୍ଯ ଯୁଗୀନ ଓଡ଼ିଆ ସାହିତ୍ଯର ମୁଖ୍ଯ ଲକ୍ଷଣ କେଉଁଟି ?",
+      "options": [
+        "ଭକ୍ତି ଅନୁଭୂତି",
+        "ରୋମାନ୍ଟିକ ଅନୁଭୂତି",
+        "ଐତିହାସିକ ଅନୁଭୂତି",
+        "ଦାର୍ଶନିକ ଅନୁଭୂତି"
+      ],
+      "correctIndex": 0,
+      "explanation": "ମଧ୍ଯ ଯୁଗୀନ ଓଡ଼ିଆ ସାହିତ୍ଯର ମୁଖ୍ଯ ଲକ୍ଷଣ ଭକ୍ତି ଅନୁଭୂତି ।",
+      "topicTag": "Medieval Odia Literature, Bhakti Movement"
+    },
+    {
+      "id": "ai-7e5939d250ac2e804344",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କବିଙ୍କ ରଚନା କେଉଁ ଭାଷାରେ ଲିଖିତ ?",
+      "options": [
+        "ଓଡ଼ିଆ",
+        "ହିନ୍ଦୀ",
+        "ସଂସ୍କୃତ",
+        "ପ୍ରାକୃତ"
+      ],
+      "correctIndex": 0,
+      "explanation": "ପଞ୍ଚସଖା କବିଙ୍କ ରଚନା ଓଡ଼ିଆ ଭାଷାରେ ଲିଖିତ ।",
+      "topicTag": "Panchasakha, Odia Language"
+    },
+    {
+      "id": "ai-d6f28e3adb904ccaafa6",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ସାରଳା ଦାସ କେଉଁ ଗ୍ରନ୍ଥ ରଚନା କରିଥିଲେ ?",
+      "options": [
+        "ମହାଭାରତ",
+        "ରାମାୟଣ",
+        "ଭାଗବତ",
+        "ଗୀତା"
+      ],
+      "correctIndex": 0,
+      "explanation": "ସାରଳା ଦାସ ମହାଭାରତ ଗ୍ରନ୍ଥ ରଚନା କରିଥିଲେ ।",
+      "topicTag": "Sarala Das, Odia Literature"
+    },
+    {
+      "id": "ai-3e819a1215b1097d2725",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କାଲର ଓଡ଼ିଆ ସାହିତ୍ଯ କେମାନେ ଥିଲା ?",
+      "options": [
+        "ଭକ୍ତି ଆଧାରିତ",
+        "ରୋମାନ୍ଟିକ ଆଧାରିତ",
+        "ଐତିହାସିକ ଆଧାରିତ",
+        "ଦାର୍ଶନିକ ଆଧାରିତ"
+      ],
+      "correctIndex": 0,
+      "explanation": "ପଞ୍ଚସଖା କାଲର ଓଡ଼ିଆ ସାହିତ୍ଯ ଭକ୍ତି ଆଧାରିତ ଥିଲା ।",
+      "topicTag": "Panchasakha, Odia Literature"
+    },
+    {
+      "id": "ai-d48a6a96291e8cbbbc83",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ଓଡ଼ିଆ ଭାଷା କେଉଁ ଶ୍ରେଣୀର ଭାଷା ?",
+      "options": [
+        "ଇଣ୍ଡୋ-ଆର୍ଯ୍ୟନ",
+        "ଦ୍ରାବିଡ଼",
+        "ଚୀନ-ତିବ୍ବତ",
+        "ଆଫ୍ରୋ-ଏଶିଆ"
+      ],
+      "correctIndex": 0,
+      "explanation": "ଓଡ଼ିଆ ଭାଷା ଇଣ୍ଡୋ-ଆର୍ଯ୍ୟନ ଶ୍ରେଣୀର ଭାଷା ।",
+      "topicTag": "Odia Language, Linguistics"
+    },
+    {
+      "id": "ai-c39e66c13641be0dc835",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ମଧ୍ଯ ଯୁଗୀନ ଓଡ଼ିଆ ସାହିତ୍ଯ କେଉଁ ଶୈଳୀରେ ଲିଖିତ ?",
+      "options": [
+        "ଭକ୍ତି ଶୈଳୀ",
+        "ରୋମାନ୍ଟିକ ଶୈଳୀ",
+        "ଐତିହାସିକ ଶୈଳୀ",
+        "ଦାର୍ଶନିକ ଶୈଳୀ"
+      ],
+      "correctIndex": 0,
+      "explanation": "ମଧ୍ଯ ଯୁଗୀନ ଓଡ଼ିଆ ସାହିତ୍ଯ ଭକ୍ତି ଶୈଳୀରେ ଲିଖିତ ।",
+      "topicTag": "Medieval Odia Literature, Bhakti Movement"
+    },
+    {
+      "id": "ai-b42b628a1278d7b16044",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କାଲ କେଉଁ କାଳ ଖ୍ରୀଷ୍ଟାବ୍ଦ ?",
+      "options": [
+        "୧୫ ଶ ଶତାବ୍ଦୀ",
+        "୧୬ ଶ ଶତାବ୍ଦୀ",
+        "୧୭ ଶ ଶତାବ୍ଦୀ",
+        "୧୮ ଶ ଶତାବ୍ଦୀ"
+      ],
+      "correctIndex": 1,
+      "explanation": "ପଞ୍ଚସଖା କାଲ ୧୬ ଶ ଶତାବ୍ଦୀ ଖ୍ରୀଷ୍ଟାବ୍ଦ ।",
+      "topicTag": "Panchasakha, Odia Literature"
     }
   ]
 }
