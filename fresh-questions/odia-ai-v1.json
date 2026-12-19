@@ -1,8 +1,8 @@
 {
   "version": 1,
   "kind": "ai_generated_original_practice_not_pyq",
-  "updatedAt": "2026-12-19T13:14:38.381195+00:00",
-  "count": 148,
+  "updatedAt": "2026-12-19T19:07:55.600680+00:00",
+  "count": 154,
   "questions": [
     {
       "id": "ai-83c631a76db2e3b33aae",
@@ -2075,6 +2075,90 @@
       "correctIndex": 1,
       "explanation": "ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ ଓଡ଼ିଆ ଭାଷା ଓ ସାହିତ୍ୟର ଐତିହାସିକ ତଥ୍ୟ ଉପରେ ଲେଖନ କରିଥିଲେ।",
       "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
+    },
+    {
+      "id": "ai-5d0418a5a66b7ffebb41",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କବିଙ୍କ ମଧ୍ୟରୁ କେଉଁ ଜଣେ 'ଚଇତନ୍ୟ ଭାଗବତ' ରଚନା କରିଛନ୍ତି?",
+      "options": [
+        "ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ",
+        "ଜଗନ୍ନାଥ ଦାସ",
+        "ଯଶୋବନ୍ତ ଦାସ",
+        "ଅନନ୍ତ ଦାସ"
+      ],
+      "correctIndex": 0,
+      "explanation": "ପଞ୍ଚସଖା କବିଙ୍କ ମଧ୍ୟରୁ ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ 'ଚଇତନ୍ୟ ଭାଗବତ' ରଚନା କରିଛନ୍ତି ।",
+      "topicTag": "Panchasakha"
+    },
+    {
+      "id": "ai-f6902e74f18d24edcae0",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ଓଡ଼ିଆ ଭାଷାର ପ୍ରଥମ ଲେଖକ କେ?",
+      "options": [
+        "ସାରଳା ଦାସ",
+        "ଜଗନ୍ନାଥ ଦାସ",
+        "ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ",
+        "ଜୟଦେବ"
+      ],
+      "correctIndex": 0,
+      "explanation": "ଓଡ଼ିଆ ଭାଷାର ପ୍ରଥମ ଲେଖକ ସାରଳା ଦାସ ।",
+      "topicTag": "Sarala Das"
+    },
+    {
+      "id": "ai-328d8719eefc1a19862b",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କାବ୍ୟର ମୁଖ୍ୟ ବିଷୟ କେ?",
+      "options": [
+        "ଭକ୍ତି",
+        "ପ୍ରେମ",
+        "ଯୁଦ୍ଧ",
+        "ରାଜନୀତି"
+      ],
+      "correctIndex": 0,
+      "explanation": "ପଞ୍ଚସଖା କାବ୍ୟର ମୁଖ୍ୟ ବିଷୟ ଭକ୍ତି ।",
+      "topicTag": "Panchasakha"
+    },
+    {
+      "id": "ai-4a46a8178588142f519e",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ଓଡ଼ିଆ ଭାଷାର ପ୍ରାଚୀନ ଯୁଗର କବି କେ?",
+      "options": [
+        "ଜଗନ୍ନାଥ ଦାସ",
+        "ସାରଳା ଦାସ",
+        "ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ",
+        "ଜୟଦେବ"
+      ],
+      "correctIndex": 1,
+      "explanation": "ଓଡ଼ିଆ ଭାଷାର ପ୍ରାଚୀନ ଯୁଗର କବି ସାରଳା ଦାସ ।",
+      "topicTag": "Sarala Das"
+    },
+    {
+      "id": "ai-e42f77fd7afa15c31396",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ଓଡ଼ିଆ ଭାଷାର ମଧ୍ୟଯୁଗ କାଳ କେ?",
+      "options": [
+        "୧୨ ଶ ଶତାବ୍ଦୀ - ୧୫ ଶ ଶତାବ୍ଦୀ",
+        "୧୫ ଶ ଶତାବ୍ଦୀ - ୧୮ ଶ ଶତାବ୍ଦୀ",
+        "୧୮ ଶ ଶତାବ୍ଦୀ - ୨୦ ଶ ଶତାବ୍ଦୀ",
+        "୨୦ ଶ ଶତାବ୍ଦୀ - ୨୧ ଶ ଶତାବ୍ଦୀ"
+      ],
+      "correctIndex": 1,
+      "explanation": "ଓଡ଼ିଆ ଭାଷାର ମଧ୍ୟଯୁଗ କାଳ ୧୫ ଶ ଶତାବ୍ଦୀ - ୧୮ ଶ ଶତାବ୍ଦୀ ।",
+      "topicTag": "Ancient and Medieval Odia Literature"
+    },
+    {
+      "id": "ai-797ceb3d848106d11605",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କାବ୍ୟ କେଉଁ ଭାଷାରେ ଲିଖିତ?",
+      "options": [
+        "ଓଡ଼ିଆ",
+        "ହିନ୍ଦୀ",
+        "ଇଂରାଜୀ",
+        "ସଂସ୍କୃତ"
+      ],
+      "correctIndex": 0,
+      "explanation": "ପଞ୍ଚସଖା କାବ୍ୟ ଓଡ଼ିଆ ଭାଷାରେ ଲିଖିତ ।",
+      "topicTag": "Panchasakha"
     }
   ]
 }
