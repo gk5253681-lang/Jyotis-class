@@ -1,8 +1,8 @@
 {
   "version": 1,
   "kind": "ai_generated_original_practice_not_pyq",
-  "updatedAt": "2026-12-19T01:31:17.254794+00:00",
-  "count": 140,
+  "updatedAt": "2026-12-19T07:21:59.273769+00:00",
+  "count": 148,
   "questions": [
     {
       "id": "ai-83c631a76db2e3b33aae",
@@ -1963,6 +1963,118 @@
       "correctIndex": 1,
       "explanation": "ପଞ୍ଚସଖା କାଲ ୧୬ ଶ ଶତାବ୍ଦୀ ଖ୍ରୀଷ୍ଟାବ୍ଦ ।",
       "topicTag": "Panchasakha, Odia Literature"
+    },
+    {
+      "id": "ai-b2fa567a6bae5d952e1d",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କବିମାନଙ୍କ ମଧ୍ୟରୁ କେହେଁ ଅର୍ଥନୀତି ଓ ରାଜନୀତି ବିଷୟରେ ଲେଖନ କରିଥିଲେ?",
+      "options": [
+        "ସାରଳା ଦାସ",
+        "ଜଗନ୍ନାଥ ଦାସ",
+        "ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ",
+        "ବଳରାମ ଦାସ"
+      ],
+      "correctIndex": 2,
+      "explanation": "ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ ଅର୍ଥନୀତି ଓ ରାଜନୀତି ବିଷୟରେ ଲେଖନ କରିଥିଲେ।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
+    },
+    {
+      "id": "ai-649d6d32b34202d071e9",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କବିମାନଙ୍କ ମଧ୍ୟରୁ କେହେଁ ତତ୍ତ୍ୱ ଓ ଦର୍ଶନ ବିଷୟରେ ଲେଖନ କରିଥିଲେ?",
+      "options": [
+        "ଜଗନ୍ନାଥ ଦାସ",
+        "ସାରଳା ଦାସ",
+        "ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ",
+        "ଯଶୋବନ୍ତ ଦାସ"
+      ],
+      "correctIndex": 1,
+      "explanation": "ଜଗନ୍ନାଥ ଦାସ ତତ୍ତ୍ୱ ଓ ଦର୍ଶନ ବିଷୟରେ ଲେଖନ କରିଥିଲେ।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
+    },
+    {
+      "id": "ai-c3ee872364ba4ece4517",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ଓଡ଼ିଆ ସାହିତ୍ୟର ପଞ୍ଚସଖା ଯୁଗ କିପରି ପରିଚିତ?",
+      "options": [
+        "ଚାଉତିଶା ଯୁଗ",
+        "ପଞ୍ଚସଖା ଯୁଗ",
+        "ରୀତି ଯୁଗ",
+        "ଭକ୍ତି ଯୁଗ"
+      ],
+      "correctIndex": 1,
+      "explanation": "ପଞ୍ଚସଖା ଯୁଗ ହିଁ ଓଡ଼ିଆ ସାହିତ୍ୟର ପଞ୍ଚସଖା ଯୁଗ ପରିଚିତ।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
+    },
+    {
+      "id": "ai-8193542712b3365797b6",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କବିମାନଙ୍କ ମଧ୍ୟରୁ କେହେଁ ଭକ୍ତି ଆନ୍ଦୋଳନ ଉପରେ ଲେଖନ କରିଥିଲେ?",
+      "options": [
+        "ଜଗନ୍ନାଥ ଦାସ",
+        "ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ",
+        "ଯଶୋବନ୍ତ ଦାସ",
+        "ବଳରାମ ଦାସ"
+      ],
+      "correctIndex": 1,
+      "explanation": "ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ ଭକ୍ତି ଆନ୍ଦୋଳନ ଉପରେ ଲେଖନ କରିଥିଲେ।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
+    },
+    {
+      "id": "ai-ae66bd2e2bc68c642da3",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କବିମାନଙ୍କ ମଧ୍ୟରୁ କେହେଁ ଓଡ଼ିଆ ଭାଷା ଓ ସାହିତ୍ୟର ଉନ୍ନତି ପାଇଁ କାର୍ଯ୍ୟ କରିଥିଲେ?",
+      "options": [
+        "ଜଗନ୍ନାଥ ଦାସ",
+        "ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ",
+        "ସାରଳା ଦାସ",
+        "ଯଶୋବନ୍ତ ଦାସ"
+      ],
+      "correctIndex": 2,
+      "explanation": "ସାରଳା ଦାସ ଓଡ଼ିଆ ଭାଷା ଓ ସାହିତ୍ୟର ଉନ୍ନତି ପାଇଁ କାର୍ଯ୍ୟ କରିଥିଲେ।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
+    },
+    {
+      "id": "ai-3308102610c320fbb1f7",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କବିମାନଙ୍କ ମଧ୍ୟରୁ କେହେଁ ଓଡ଼ିଆ ଜନଜୀବନ ଉପରେ ଲେଖନ କରିଥିଲେ?",
+      "options": [
+        "ଜଗନ୍ନାଥ ଦାସ",
+        "ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ",
+        "ଯଶୋବନ୍ତ ଦାସ",
+        "ବଳରାମ ଦାସ"
+      ],
+      "correctIndex": 3,
+      "explanation": "ବଳରାମ ଦାସ ଓଡ଼ିଆ ଜନଜୀବନ ଉପରେ ଲେଖନ କରିଥିଲେ।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
+    },
+    {
+      "id": "ai-e647c241d715caec948b",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କବିମାନଙ୍କ ମଧ୍ୟରୁ କେହେଁ ଓଡ଼ିଆ ଲୋକ ସାହିତ୍ୟ ଉପରେ ଲେଖନ କରିଥିଲେ?",
+      "options": [
+        "ଜଗନ୍ନାଥ ଦାସ",
+        "ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ",
+        "ଯଶୋବନ୍ତ ଦାସ",
+        "ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ ଓ ଯଶୋବନ୍ତ ଦାସ"
+      ],
+      "correctIndex": 3,
+      "explanation": "ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ ଓ ଯଶୋବନ୍ତ ଦାସ ଓଡ଼ିଆ ଲୋକ ସାହିତ୍ୟ ଉପରେ ଲେଖନ କରିଥିଲେ।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
+    },
+    {
+      "id": "ai-6eb30572a6f8c309e7ca",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କବିମାନଙ୍କ ମଧ୍ୟରୁ କେହେଁ ଓଡ଼ିଆ ଭାଷା ଓ ସାହିତ୍ୟର ଐତିହାସିକ ତଥ୍ୟ ଉପରେ ଲେଖନ କରିଥିଲେ?",
+      "options": [
+        "ଜଗନ୍ନାଥ ଦାସ",
+        "ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ",
+        "ଯଶୋବନ୍ତ ଦାସ",
+        "ସାରଳା ଦାସ"
+      ],
+      "correctIndex": 1,
+      "explanation": "ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ ଓଡ଼ିଆ ଭାଷା ଓ ସାହିତ୍ୟର ଐତିହାସିକ ତଥ୍ୟ ଉପରେ ଲେଖନ କରିଥିଲେ।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
     }
   ]
 }
