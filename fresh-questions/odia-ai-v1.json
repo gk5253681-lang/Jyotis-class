@@ -1,8 +1,8 @@
 {
   "version": 1,
   "kind": "ai_generated_original_practice_not_pyq",
-  "updatedAt": "2026-12-26T22:10:56.551330+00:00",
-  "count": 166,
+  "updatedAt": "2026-12-27T06:08:49.012031+00:00",
+  "count": 174,
   "questions": [
     {
       "id": "ai-83c631a76db2e3b33aae",
@@ -2327,6 +2327,118 @@
       "correctIndex": 0,
       "explanation": "ଯଶୋବନ୍ତ ଦାସ ପ୍ରଶ୍ନୋତ୍ତର ମାଲିକା ରଚନା କରିଥିଲେ।",
       "topicTag": "ଯଶୋବନ୍ତ ଦାସ"
+    },
+    {
+      "id": "ai-9bdfc3fe66a3f326d779",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ସାରଳା ଦାସଙ୍କ ରଚିତ 'ଚଇତନ୍ୟ ଭାଗବତ' କେଉଁ ଭାଷାରେ ଲିଖିତ?",
+      "options": [
+        "ପାଲି",
+        "ଓଡ଼ିଆ",
+        "ସଂସ୍କୃତ",
+        "ହିନ୍ଦୀ"
+      ],
+      "correctIndex": 1,
+      "explanation": "ଚଇତନ୍ୟ ଭାଗବତ ଓଡ଼ିଆ ଭାଷାରେ ଲିଖିତ",
+      "topicTag": "Sarala Das"
+    },
+    {
+      "id": "ai-c88e906cb7e089f420ae",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କବିଙ୍କ ମଧ୍ୟରୁ କେଉଁ ଜଣଙ୍କୁ 'ଆଦି କବି' କୁହାଯାଏ?",
+      "options": [
+        "ଜଗନ୍ନାଥ ଦାସ",
+        "ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ",
+        "ଚୈତନ୍ୟ ଦାସ",
+        "ସାରଳା ଦାସ"
+      ],
+      "correctIndex": 3,
+      "explanation": "ସାରଳା ଦାସଙ୍କୁ ଓଡ଼ିଆ ସାହିତ୍ୟର 'ଆଦି କବି' କୁହାଯାଏ",
+      "topicTag": "Sarala Das"
+    },
+    {
+      "id": "ai-4c30b0ac9c4e0b2fd0e4",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ଓଡ଼ିଆ ଭାଷାର ପ୍ରଥମ ଅଭିଧାନ 'ପ୍ରଥମ ଅଭିଧାନ' କେଉଁ ଭାଷାରେ ଲିଖିତ?",
+      "options": [
+        "ଓଡ଼ିଆ",
+        "ଇଂରାଜୀ",
+        "ସଂସ୍କୃତ",
+        "ହିନ୍ଦୀ"
+      ],
+      "correctIndex": 0,
+      "explanation": "ପ୍ରଥମ ଅଭିଧାନ ଓଡ଼ିଆ ଭାଷାରେ ଲିଖିତ",
+      "topicTag": "Ancient and Medieval Odia Literature"
+    },
+    {
+      "id": "ai-4660174822632e81ef23",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କାବ୍ୟ କେଉଁ ଶତାବ୍ଦୀରେ ରଚିତ?",
+      "options": [
+        "15",
+        "16",
+        "17",
+        "18"
+      ],
+      "correctIndex": 1,
+      "explanation": "ପଞ୍ଚସଖା କାବ୍ୟ 16 ଶତାବ୍ଦୀରେ ରଚିତ",
+      "topicTag": "Panchasakha"
+    },
+    {
+      "id": "ai-bb2d13ec13273066b7ba",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ଓଡ଼ିଆ ସାହିତ୍ୟର ପ୍ରାଚୀନ ଯୁଗ କେଉଁ ଶତାବ୍ଦୀରେ ଆରମ୍ଭ?",
+      "options": [
+        "10",
+        "12",
+        "13",
+        "15"
+      ],
+      "correctIndex": 0,
+      "explanation": "ଓଡ଼ିଆ ସାହିତ୍ୟର ପ୍ରାଚୀନ ଯୁଗ 10 ଶତାବ୍ଦୀରେ ଆରମ୍ଭ",
+      "topicTag": "Ancient and Medieval Odia Literature"
+    },
+    {
+      "id": "ai-2da48466e9498bc645be",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କାବ୍ୟର ପ୍ରମୁଖ କବି କେ?",
+      "options": [
+        "ଜଗନ୍ନାଥ ଦାସ",
+        "ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ",
+        "ଚୈତନ୍ୟ ଦାସ",
+        "ଯଶୋବନ୍ତ ଦାସ"
+      ],
+      "correctIndex": 0,
+      "explanation": "ପଞ୍ଚସଖା କାବ୍ୟର ପ୍ରମୁଖ କବି ଜଗନ୍ନାଥ ଦାସ",
+      "topicTag": "Panchasakha"
+    },
+    {
+      "id": "ai-249bfa2cbc4ee6f9bd81",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ଓଡ଼ିଆ ଭାଷାର ପ୍ରଥମ ମହାକାବ୍ୟ 'ସାରଳା ମହାଭାରତ' କେଉଁ ଶତାବ୍ଦୀରେ ରଚିତ?",
+      "options": [
+        "14",
+        "15",
+        "16",
+        "17"
+      ],
+      "correctIndex": 1,
+      "explanation": "ସାରଳା ମହାଭାରତ 15 ଶତାବ୍ଦୀରେ ରଚିତ",
+      "topicTag": "Sarala Das"
+    },
+    {
+      "id": "ai-17086988f185174aa29d",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କାବ୍ୟ କେଉଁ କବିଙ୍କ ଦ୍ୱାରା ରଚିତ?",
+      "options": [
+        "ଜଗନ୍ନାଥ ଦାସ, ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ, ଚୈତନ୍ୟ ଦାସ, ଯଶୋବନ୍ତ ଦାସ",
+        "ଜଗନ୍ନାଥ ଦାସ, ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ, ଚୈତନ୍ୟ ଦାସ",
+        "ଜଗନ୍ନାଥ ଦାସ, ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ",
+        "ଜଗନ୍ନାଥ ଦାସ"
+      ],
+      "correctIndex": 0,
+      "explanation": "ପଞ୍ଚସଖା କାବ୍ୟ ଜଗନ୍ନାଥ ଦାସ, ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ, ଚୈତନ୍ୟ ଦାସ, ଯଶୋବନ୍ତ ଦାସ କବିଙ୍କ ଦ୍ୱାରା ରଚିତ",
+      "topicTag": "Panchasakha"
     }
   ]
 }
