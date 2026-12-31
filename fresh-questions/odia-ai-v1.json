@@ -1,8 +1,8 @@
 {
   "version": 1,
   "kind": "ai_generated_original_practice_not_pyq",
-  "updatedAt": "2026-12-31T06:57:13.049827+00:00",
-  "count": 183,
+  "updatedAt": "2026-12-31T20:08:47.997919+00:00",
+  "count": 184,
   "questions": [
     {
       "id": "ai-83c631a76db2e3b33aae",
@@ -2565,6 +2565,20 @@
       "correctIndex": 1,
       "explanation": "ପଞ୍ଚସଖା କବି ମଧ୍ଯ ଯୁଗର ପ୍ରତିନିଧି।",
       "topicTag": "ପଞ୍ଚସଖା ଓ ପ୍ରାଚୀନ ଓ ମଧ୍ଯଯୁଗୀୟ ଓଡ଼ିଆ ସାହିତ୍ଯ"
+    },
+    {
+      "id": "ai-ae2f6eacdaee72adf533",
+      "topicKey": "GRAMMAR_LINGUISTICS",
+      "stem": "ବିକାର ଅନୁସାରେ ପରିବର୍ତ୍ତି ପ୍ରଥମ ଶରୀରେ କିତା ସ୍ଥିତ ହ​ରେ ଦେଖାଯାଯିବ?",
+      "options": [
+        "ପ୍ରଥମ ଶରୀର",
+        "मध्यम",
+        "अन्त",
+        "बहिर्मुखी"
+      ],
+      "correctIndex": 0,
+      "explanation": "बिकारे के विकारों में प्रथम शिरोणी विकार ही होता है, जिसे 'अभिनिबेश' कहते हैं।",
+      "topicTag": "Odia_Grammar_Sandhi_Cases"
     }
   ]
 }
