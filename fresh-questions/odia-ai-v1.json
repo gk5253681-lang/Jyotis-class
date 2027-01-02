@@ -1,8 +1,8 @@
 {
   "version": 1,
   "kind": "ai_generated_original_practice_not_pyq",
-  "updatedAt": "2027-01-01T20:11:06.375444+00:00",
-  "count": 184,
+  "updatedAt": "2027-01-02T06:53:23.894792+00:00",
+  "count": 190,
   "questions": [
     {
       "id": "ai-83c631a76db2e3b33aae",
@@ -2579,6 +2579,90 @@
       "correctIndex": 0,
       "explanation": "बिकारे के विकारों में प्रथम शिरोणी विकार ही होता है, जिसे 'अभिनिबेश' कहते हैं।",
       "topicTag": "Odia_Grammar_Sandhi_Cases"
+    },
+    {
+      "id": "ai-1475eafb22ed1005ccea",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କବିମାନଙ୍କ ମଧ୍ୟରୁ କେହି ଓଡ଼ିଆ ଭାଷା ଓ ସାହିତ୍ୟର ପ୍ରଥମ ଅଗ୍ରଣୀ ଥିଲେ?",
+      "options": [
+        "ସାରଳା ଦାସ",
+        "ଜୟଦେବ",
+        "ମାର୍କଣ୍ଡ ଦାସ",
+        "ଚିତ୍ତ ଦାସ"
+      ],
+      "correctIndex": 0,
+      "explanation": "ସାରଳା ଦାସ ଓଡ଼ିଆ ଭାଷା ଓ ସାହିତ୍ୟର ପ୍ରଥମ ଅଗ୍ରଣୀ ଥିଲେ।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
+    },
+    {
+      "id": "ai-e74bffad9756c40ae902",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କବିମାନଙ୍କ ରଚନା କାଳ କେଉଁ ଶତାବ୍ଦୀ?",
+      "options": [
+        "୧୨ ଶତାବ୍ଦୀ",
+        "୧୩ ଶତାବ୍ଦୀ",
+        "୧୪ ଶତାବ୍ଦୀ",
+        "୧୫ ଶତାବ୍ଦୀ"
+      ],
+      "correctIndex": 2,
+      "explanation": "ପଞ୍ଚସଖା କବିମାନଙ୍କ ରଚନା କାଳ ୧୪ ଶତାବ୍ଦୀ।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
+    },
+    {
+      "id": "ai-e39414d4acf93e2046b3",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କବିମାନଙ୍କ ମଧ୍ୟରୁ କେହି ଗୀତ ଗୋବିନ୍ଦ ରଚନା କରିଥିଲେ?",
+      "options": [
+        "ଜୟଦେବ",
+        "ସାରଳା ଦାସ",
+        "ଚିତ୍ତ ଦାସ",
+        "ମାର୍କଣ୍ଡ ଦାସ"
+      ],
+      "correctIndex": 0,
+      "explanation": "ପଞ୍ଚସଖା କବିମାନଙ୍କ ମଧ୍ୟରୁ ଜୟଦେବ ଗୀତ ଗୋବିନ୍ଦ ରଚନା କରିଥିଲେ।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
+    },
+    {
+      "id": "ai-6b74af1357538352aad6",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କବିମାନଙ୍କ ରଚନା କାଳ କେଉଁ ରାଜାଙ୍କ ଶାସନ କାଳରେ ଥିଲା?",
+      "options": [
+        "ଗଜପତି କପିଳେନ୍ଦ୍ର ଦେବ",
+        "ଗଜପତି ପ୍ରତାପରୁଦ୍ର ଦେବ",
+        "ଗଜପତି ନୃସିଂହ ଦେବ",
+        "ଗଜପତି ଚଉଦ୍ର ଦେବ"
+      ],
+      "correctIndex": 1,
+      "explanation": "ପଞ୍ଚସଖା କବିମାନଙ୍କ ରଚନା କାଳ ଗଜପତି ପ୍ରତାପରୁଦ୍ର ଦେବଙ୍କ ଶାସନ କାଳରେ ଥିଲା।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
+    },
+    {
+      "id": "ai-d5806c306afd9adaa3d4",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କବିମାନଙ୍କ ମଧ୍ୟରୁ କେହି ରସ କୁଲୀ ରଚନା କରିଥିଲେ?",
+      "options": [
+        "ଜୟଦେବ",
+        "ସାରଳା ଦାସ",
+        "ଚିତ୍ତ ଦାସ",
+        "ମାର୍କଣ୍ଡ ଦାସ"
+      ],
+      "correctIndex": 2,
+      "explanation": "ପଞ୍ଚସଖା କବିମାନଙ୍କ ମଧ୍ୟରୁ ଚିତ୍ତ ଦାସ ରସ କୁଲୀ ରଚନା କରିଥିଲେ।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
+    },
+    {
+      "id": "ai-d85f4e378ded29739482",
+      "topicKey": "ANCIENT_MEDIEVAL",
+      "stem": "ପଞ୍ଚସଖା କବିମାନଙ୍କ ମଧ୍ୟରୁ କେହି ମହାଭାରତ ରଚନା କରିଥିଲେ?",
+      "options": [
+        "ଜୟଦେବ",
+        "ସାରଳା ଦାସ",
+        "ଚିତ୍ତ ଦାସ",
+        "ମାର୍କଣ୍ଡ ଦାସ"
+      ],
+      "correctIndex": 1,
+      "explanation": "ପଞ୍ଚସଖା କବିମାନଙ୍କ ମଧ୍ୟରୁ ସାରଳା ଦାସ ମହାଭାରତ ରଚନା କରିଥିଲେ।",
+      "topicTag": "Sarala Das, Panchasakha, ancient and medieval Odia literature"
     }
   ]
 }
